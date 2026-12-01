@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-01T09:31:33-0500",
+  "generated_at": "2026-12-01T09:34:26-0500",
   "today": {
     "date": "2026-12-01",
     "claude": {
@@ -19,8 +19,8 @@
           "company": "Cloudflare Inc.",
           "prev_close": 331.75,
           "predicted_change_pct": 8.5,
-          "open_price": 331,
-          "gap_pct": -0.23
+          "open_price": null,
+          "gap_pct": null
         },
         {
           "rank": 2,
@@ -30,8 +30,8 @@
           "company": "Zscaler Inc.",
           "prev_close": 260.46,
           "predicted_change_pct": 7.9,
-          "open_price": 260.58,
-          "gap_pct": 0.05
+          "open_price": null,
+          "gap_pct": null
         },
         {
           "rank": 3,
@@ -41,8 +41,8 @@
           "company": "Palo Alto Networks Inc.",
           "prev_close": 403.96,
           "predicted_change_pct": 7.5,
-          "open_price": 392.23,
-          "gap_pct": -2.9
+          "open_price": null,
+          "gap_pct": null
         },
         {
           "rank": 4,
@@ -52,8 +52,8 @@
           "company": "Moderna Inc.",
           "prev_close": 243.8,
           "predicted_change_pct": 6.8,
-          "open_price": 242.6,
-          "gap_pct": -0.49
+          "open_price": null,
+          "gap_pct": null
         },
         {
           "rank": 5,
@@ -63,8 +63,8 @@
           "company": "Alphabet Inc.",
           "prev_close": 295.16,
           "predicted_change_pct": 6.2,
-          "open_price": 294.6,
-          "gap_pct": -0.19
+          "open_price": null,
+          "gap_pct": null
         },
         {
           "rank": 6,
@@ -74,8 +74,8 @@
           "company": "Snowflake Inc.",
           "prev_close": 291.21,
           "predicted_change_pct": 4.8,
-          "open_price": 294.58,
-          "gap_pct": 1.16
+          "open_price": null,
+          "gap_pct": null
         },
         {
           "rank": 7,
@@ -85,8 +85,8 @@
           "company": "Iris Energy Limited",
           "prev_close": 14.89,
           "predicted_change_pct": 4.5,
-          "open_price": 15.38,
-          "gap_pct": 3.29
+          "open_price": null,
+          "gap_pct": null
         },
         {
           "rank": 8,
@@ -96,8 +96,8 @@
           "company": "Core Scientific Inc.",
           "prev_close": 12.31,
           "predicted_change_pct": 4.0,
-          "open_price": 12.63,
-          "gap_pct": 2.6
+          "open_price": null,
+          "gap_pct": null
         },
         {
           "rank": 9,
@@ -107,8 +107,8 @@
           "company": "Hut 8 Mining Corp.",
           "prev_close": 56.35,
           "predicted_change_pct": 3.8,
-          "open_price": 61.6,
-          "gap_pct": 9.32
+          "open_price": null,
+          "gap_pct": null
         },
         {
           "rank": 10,
@@ -118,8 +118,8 @@
           "company": "Micron Technology Inc.",
           "prev_close": 690.46,
           "predicted_change_pct": 3.5,
-          "open_price": 699.34,
-          "gap_pct": 1.29
+          "open_price": null,
+          "gap_pct": null
         }
       ],
       "losers": [
@@ -131,8 +131,8 @@
           "company": "QUALCOMM Inc.",
           "prev_close": 170.73,
           "predicted_change_pct": -4.1,
-          "open_price": 171.1,
-          "gap_pct": 0.22
+          "open_price": null,
+          "gap_pct": null
         },
         {
           "rank": 2,
@@ -142,8 +142,8 @@
           "company": "Adobe Inc.",
           "prev_close": 226.43,
           "predicted_change_pct": -3.8,
-          "open_price": 224.72,
-          "gap_pct": -0.76
+          "open_price": null,
+          "gap_pct": null
         },
         {
           "rank": 3,
@@ -153,8 +153,8 @@
           "company": "XPeng Inc.",
           "prev_close": 8.89,
           "predicted_change_pct": -3.5,
-          "open_price": 8.7,
-          "gap_pct": -2.14
+          "open_price": null,
+          "gap_pct": null
         },
         {
           "rank": 4,
@@ -164,8 +164,8 @@
           "company": "TJX Companies Inc.",
           "prev_close": 138.75,
           "predicted_change_pct": -3.2,
-          "open_price": 137.82,
-          "gap_pct": -0.67
+          "open_price": null,
+          "gap_pct": null
         },
         {
           "rank": 5,
@@ -175,8 +175,8 @@
           "company": "Vertex Pharmaceuticals Inc.",
           "prev_close": 517.73,
           "predicted_change_pct": -2.9,
-          "open_price": 518.2,
-          "gap_pct": 0.09
+          "open_price": null,
+          "gap_pct": null
         },
         {
           "rank": 6,
@@ -186,8 +186,8 @@
           "company": "DexCom Inc.",
           "prev_close": 82.51,
           "predicted_change_pct": -2.8,
-          "open_price": 84.18,
-          "gap_pct": 2.02
+          "open_price": null,
+          "gap_pct": null
         },
         {
           "rank": 7,
@@ -197,8 +197,8 @@
           "company": "General Mills Inc.",
           "prev_close": 34.39,
           "predicted_change_pct": -2.7,
-          "open_price": 34.37,
-          "gap_pct": -0.06
+          "open_price": null,
+          "gap_pct": null
         },
         {
           "rank": 8,
@@ -208,8 +208,8 @@
           "company": "Coinbase Global Inc.",
           "prev_close": 103.91,
           "predicted_change_pct": -2.5,
-          "open_price": 110.61,
-          "gap_pct": 6.45
+          "open_price": null,
+          "gap_pct": null
         },
         {
           "rank": 9,
@@ -219,8 +219,8 @@
           "company": "Apple Inc.",
           "prev_close": 354.0,
           "predicted_change_pct": -2.3,
-          "open_price": 349.08,
-          "gap_pct": -1.39
+          "open_price": null,
+          "gap_pct": null
         },
         {
           "rank": 10,
@@ -230,8 +230,8 @@
           "company": "Walmart Inc.",
           "prev_close": 130.03,
           "predicted_change_pct": -2.1,
-          "open_price": 129.52,
-          "gap_pct": -0.39
+          "open_price": null,
+          "gap_pct": null
         }
       ],
       "available": true
@@ -898,18 +898,18 @@
   },
   "indices": {
     "sp500": {
-      "value": 7373.08,
-      "change_pct": 0.39,
+      "value": 7369.84,
+      "change_pct": 0.34,
       "direction": "up"
     },
     "nasdaq": {
-      "value": 24508.75,
-      "change_pct": 0.12,
+      "value": 24533.47,
+      "change_pct": 0.22,
       "direction": "up"
     },
     "dow": {
-      "value": 50947.36,
-      "change_pct": 0.24,
+      "value": 50853.26,
+      "change_pct": 0.06,
       "direction": "up"
     }
   },
@@ -927,16 +927,16 @@
       "pivot": 411.61,
       "support": 406.23,
       "resistance": 419.12,
-      "a1": null,
-      "b1": null,
-      "gap_direction": null,
-      "x1": null,
-      "x2": null,
-      "x3": null,
-      "x4": null,
-      "x5": null,
+      "a1": 413.46,
+      "b1": 415.43,
+      "gap_direction": "up",
+      "x1": 415.5,
+      "x2": 418.13,
+      "x3": 2.63,
+      "x4": 1.31,
+      "x5": 414.19,
       "created_at": "2026-12-01T12:00:33.506645+00:00",
-      "updated_at": "2026-12-01T12:00:33.278216+00:00"
+      "updated_at": "2026-12-01T14:34:20.659237+00:00"
     },
     "AMZN": {
       "id": 179,
@@ -950,39 +950,16 @@
       "pivot": 258.52,
       "support": 255.85,
       "resistance": 261.41,
-      "a1": null,
-      "b1": null,
-      "gap_direction": null,
-      "x1": null,
-      "x2": null,
-      "x3": null,
-      "x4": null,
-      "x5": null,
+      "a1": 258.3,
+      "b1": 254.15,
+      "gap_direction": "down",
+      "x1": 258.11,
+      "x2": 251.15,
+      "x3": -6.96,
+      "x4": -3.48,
+      "x5": 247.67,
       "created_at": "2026-12-01T12:00:33.506645+00:00",
-      "updated_at": "2026-12-01T12:00:33.278216+00:00"
-    },
-    "META": {
-      "id": 180,
-      "date": "2026-12-01",
-      "ticker": "META",
-      "prev_date": "2026-11-30",
-      "open": 630.83,
-      "high": 641.85,
-      "low": 621.8,
-      "close": 633.47,
-      "pivot": 632.37,
-      "support": 622.9,
-      "resistance": 642.95,
-      "a1": null,
-      "b1": null,
-      "gap_direction": null,
-      "x1": null,
-      "x2": null,
-      "x3": null,
-      "x4": null,
-      "x5": null,
-      "created_at": "2026-12-01T12:00:33.506645+00:00",
-      "updated_at": "2026-12-01T12:00:33.278216+00:00"
+      "updated_at": "2026-12-01T14:34:20.659237+00:00"
     },
     "QQQ": {
       "id": 175,
@@ -996,16 +973,16 @@
       "pivot": 657.77,
       "support": 653.77,
       "resistance": 662.14,
-      "a1": null,
-      "b1": null,
-      "gap_direction": null,
-      "x1": null,
-      "x2": null,
-      "x3": null,
-      "x4": null,
-      "x5": null,
+      "a1": 657.97,
+      "b1": 661.37,
+      "gap_direction": "up",
+      "x1": 660.04,
+      "x2": 662.51,
+      "x3": 2.47,
+      "x4": 1.24,
+      "x5": 658.8,
       "created_at": "2026-12-01T12:00:33.506645+00:00",
-      "updated_at": "2026-12-01T12:00:33.278216+00:00"
+      "updated_at": "2026-12-01T14:34:20.659237+00:00"
     },
     "SPY": {
       "id": 176,
@@ -1019,16 +996,16 @@
       "pivot": 732.5,
       "support": 729.25,
       "resistance": 736.16,
-      "a1": null,
-      "b1": null,
-      "gap_direction": null,
-      "x1": null,
-      "x2": null,
-      "x3": null,
-      "x4": null,
-      "x5": null,
+      "a1": 732.08,
+      "b1": 735.54,
+      "gap_direction": "up",
+      "x1": 734.71,
+      "x2": 736.62,
+      "x3": 1.91,
+      "x4": 0.95,
+      "x5": 733.76,
       "created_at": "2026-12-01T12:00:33.506645+00:00",
-      "updated_at": "2026-12-01T12:00:33.278216+00:00"
+      "updated_at": "2026-12-01T14:34:20.659237+00:00"
     },
     "IWM": {
       "id": 177,
@@ -1042,16 +1019,39 @@
       "pivot": 273.74,
       "support": 272.14,
       "resistance": 275.2,
-      "a1": null,
-      "b1": null,
-      "gap_direction": null,
-      "x1": null,
-      "x2": null,
-      "x3": null,
-      "x4": null,
-      "x5": null,
+      "a1": 273.56,
+      "b1": 274.2,
+      "gap_direction": "up",
+      "x1": 274.41,
+      "x2": 274.95,
+      "x3": 0.54,
+      "x4": 0.27,
+      "x5": 274.14,
       "created_at": "2026-12-01T12:00:33.506645+00:00",
-      "updated_at": "2026-12-01T12:00:33.278216+00:00"
+      "updated_at": "2026-12-01T14:34:20.659237+00:00"
+    },
+    "META": {
+      "id": 180,
+      "date": "2026-12-01",
+      "ticker": "META",
+      "prev_date": "2026-11-30",
+      "open": 630.83,
+      "high": 641.85,
+      "low": 621.8,
+      "close": 633.47,
+      "pivot": 632.37,
+      "support": 622.9,
+      "resistance": 642.95,
+      "a1": 632.54,
+      "b1": 633.85,
+      "gap_direction": "up",
+      "x1": 635.22,
+      "x2": 638.5,
+      "x3": 3.28,
+      "x4": 1.64,
+      "x5": 633.58,
+      "created_at": "2026-12-01T12:00:33.506645+00:00",
+      "updated_at": "2026-12-01T14:34:20.659237+00:00"
     }
   }
 }
