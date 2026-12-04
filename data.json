@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-04T09:31:30-0500",
+  "generated_at": "2026-12-04T09:34:26-0500",
   "today": {
     "date": "2026-12-04",
     "claude": {
@@ -19,8 +19,8 @@
           "company": "Biogen Inc.",
           "prev_close": 308.25,
           "predicted_change_pct": 5.4,
-          "open_price": 310.45,
-          "gap_pct": 0.71
+          "open_price": null,
+          "gap_pct": null
         },
         {
           "rank": 2,
@@ -30,8 +30,8 @@
           "company": "Zscaler Inc.",
           "prev_close": 302.75,
           "predicted_change_pct": 4.8,
-          "open_price": 303.17,
-          "gap_pct": 0.14
+          "open_price": null,
+          "gap_pct": null
         },
         {
           "rank": 3,
@@ -41,8 +41,8 @@
           "company": "Palo Alto Networks Inc.",
           "prev_close": 461.91,
           "predicted_change_pct": 4.5,
-          "open_price": 468.13,
-          "gap_pct": 1.35
+          "open_price": null,
+          "gap_pct": null
         },
         {
           "rank": 4,
@@ -52,8 +52,8 @@
           "company": "Cloudflare Inc.",
           "prev_close": 373.65,
           "predicted_change_pct": 4.2,
-          "open_price": 371.6,
-          "gap_pct": -0.55
+          "open_price": null,
+          "gap_pct": null
         },
         {
           "rank": 5,
@@ -63,8 +63,8 @@
           "company": "International Business Machines Corp.",
           "prev_close": 274.67,
           "predicted_change_pct": 3.6,
-          "open_price": 275.7,
-          "gap_pct": 0.37
+          "open_price": null,
+          "gap_pct": null
         },
         {
           "rank": 6,
@@ -74,8 +74,8 @@
           "company": "CrowdStrike Holdings Inc.",
           "prev_close": 271.62,
           "predicted_change_pct": 3.4,
-          "open_price": 271.8,
-          "gap_pct": 0.07
+          "open_price": null,
+          "gap_pct": null
         },
         {
           "rank": 7,
@@ -85,8 +85,8 @@
           "company": "Okta Inc.",
           "prev_close": 232.17,
           "predicted_change_pct": 3.1,
-          "open_price": 234.41,
-          "gap_pct": 0.96
+          "open_price": null,
+          "gap_pct": null
         },
         {
           "rank": 8,
@@ -96,8 +96,8 @@
           "company": "Rocket Lab USA Inc.",
           "prev_close": 60.13,
           "predicted_change_pct": 2.9,
-          "open_price": 59.33,
-          "gap_pct": -1.33
+          "open_price": null,
+          "gap_pct": null
         },
         {
           "rank": 9,
@@ -107,8 +107,8 @@
           "company": "NXP Semiconductors NV",
           "prev_close": 286.82,
           "predicted_change_pct": 2.6,
-          "open_price": 278.01,
-          "gap_pct": -3.07
+          "open_price": null,
+          "gap_pct": null
         },
         {
           "rank": 10,
@@ -118,8 +118,8 @@
           "company": "Intel Corp.",
           "prev_close": 63.06,
           "predicted_change_pct": 2.3,
-          "open_price": 59.23,
-          "gap_pct": -6.07
+          "open_price": null,
+          "gap_pct": null
         }
       ],
       "losers": [
@@ -131,8 +131,8 @@
           "company": "DexCom Inc.",
           "prev_close": 71.54,
           "predicted_change_pct": -6.5,
-          "open_price": 70.75,
-          "gap_pct": -1.1
+          "open_price": null,
+          "gap_pct": null
         },
         {
           "rank": 2,
@@ -142,8 +142,8 @@
           "company": "Coinbase Global Inc.",
           "prev_close": 97.38,
           "predicted_change_pct": -4.8,
-          "open_price": 96.71,
-          "gap_pct": -0.69
+          "open_price": null,
+          "gap_pct": null
         },
         {
           "rank": 3,
@@ -153,8 +153,8 @@
           "company": "Marathon Digital Holdings Inc.",
           "prev_close": 5.82,
           "predicted_change_pct": -4.1,
-          "open_price": 5.62,
-          "gap_pct": -3.44
+          "open_price": null,
+          "gap_pct": null
         },
         {
           "rank": 4,
@@ -164,8 +164,8 @@
           "company": "MongoDB Inc.",
           "prev_close": 260.02,
           "predicted_change_pct": -3.5,
-          "open_price": 265.62,
-          "gap_pct": 2.15
+          "open_price": null,
+          "gap_pct": null
         },
         {
           "rank": 5,
@@ -175,8 +175,8 @@
           "company": "Salesforce Inc.",
           "prev_close": 182.88,
           "predicted_change_pct": -3.0,
-          "open_price": 184.6,
-          "gap_pct": 0.94
+          "open_price": null,
+          "gap_pct": null
         },
         {
           "rank": 6,
@@ -186,8 +186,8 @@
           "company": "Snowflake Inc.",
           "prev_close": 283.61,
           "predicted_change_pct": -2.7,
-          "open_price": 289.58,
-          "gap_pct": 2.11
+          "open_price": null,
+          "gap_pct": null
         },
         {
           "rank": 7,
@@ -197,8 +197,8 @@
           "company": "HubSpot Inc.",
           "prev_close": 191.42,
           "predicted_change_pct": -2.4,
-          "open_price": 193.35,
-          "gap_pct": 1.01
+          "open_price": null,
+          "gap_pct": null
         },
         {
           "rank": 8,
@@ -208,8 +208,8 @@
           "company": "Abbott Laboratories",
           "prev_close": 102.11,
           "predicted_change_pct": -2.1,
-          "open_price": 103.97,
-          "gap_pct": 1.82
+          "open_price": null,
+          "gap_pct": null
         },
         {
           "rank": 9,
@@ -219,8 +219,8 @@
           "company": "Meta Platforms Inc.",
           "prev_close": 627.51,
           "predicted_change_pct": -1.9,
-          "open_price": 636.07,
-          "gap_pct": 1.36
+          "open_price": null,
+          "gap_pct": null
         },
         {
           "rank": 10,
@@ -230,8 +230,8 @@
           "company": "Microsoft Corp.",
           "prev_close": 467.11,
           "predicted_change_pct": -1.7,
-          "open_price": 456.13,
-          "gap_pct": -2.35
+          "open_price": null,
+          "gap_pct": null
         }
       ],
       "available": true
@@ -898,18 +898,18 @@
   },
   "indices": {
     "sp500": {
-      "value": 7349.91,
-      "change_pct": -0.76,
+      "value": 7368.54,
+      "change_pct": -0.51,
       "direction": "down"
     },
     "nasdaq": {
-      "value": 24395.02,
-      "change_pct": -1.53,
+      "value": 24515.67,
+      "change_pct": -1.04,
       "direction": "down"
     },
     "dow": {
-      "value": 51230.55,
-      "change_pct": 0.14,
+      "value": 51344.67,
+      "change_pct": 0.37,
       "direction": "up"
     }
   },
@@ -927,16 +927,16 @@
       "pivot": 670.35,
       "support": 665.23,
       "resistance": 677.28,
-      "a1": null,
-      "b1": null,
-      "gap_direction": null,
-      "x1": null,
-      "x2": null,
-      "x3": null,
-      "x4": null,
-      "x5": null,
+      "a1": 672.11,
+      "b1": 660.78,
+      "gap_direction": "down",
+      "x1": 671.43,
+      "x2": 660.08,
+      "x3": -11.35,
+      "x4": -5.67,
+      "x5": 654.41,
       "created_at": "2026-12-04T12:00:33.208787+00:00",
-      "updated_at": "2026-12-04T12:00:32.899856+00:00"
+      "updated_at": "2026-12-04T14:34:21.824243+00:00"
     },
     "SPY": {
       "id": 212,
@@ -950,16 +950,16 @@
       "pivot": 737.63,
       "support": 734.53,
       "resistance": 742.29,
-      "a1": null,
-      "b1": null,
-      "gap_direction": null,
-      "x1": null,
-      "x2": null,
-      "x3": null,
-      "x4": null,
-      "x5": null,
+      "a1": 739.03,
+      "b1": 734.16,
+      "gap_direction": "down",
+      "x1": 738.72,
+      "x2": 733.16,
+      "x3": -5.56,
+      "x4": -2.78,
+      "x5": 730.38,
       "created_at": "2026-12-04T12:00:33.208787+00:00",
-      "updated_at": "2026-12-04T12:00:32.899856+00:00"
+      "updated_at": "2026-12-04T14:34:21.824243+00:00"
     },
     "IWM": {
       "id": 213,
@@ -973,16 +973,16 @@
       "pivot": 275.76,
       "support": 274.58,
       "resistance": 277.88,
-      "a1": null,
-      "b1": null,
-      "gap_direction": null,
-      "x1": null,
-      "x2": null,
-      "x3": null,
-      "x4": null,
-      "x5": null,
+      "a1": 276.65,
+      "b1": 276.99,
+      "gap_direction": "up",
+      "x1": 276.74,
+      "x2": 278.17,
+      "x3": 1.43,
+      "x4": 0.72,
+      "x5": 276.02,
       "created_at": "2026-12-04T12:00:33.208787+00:00",
-      "updated_at": "2026-12-04T12:00:32.899856+00:00"
+      "updated_at": "2026-12-04T14:34:21.824243+00:00"
     },
     "TSLA": {
       "id": 214,
@@ -996,16 +996,16 @@
       "pivot": 424.45,
       "support": 418.39,
       "resistance": 430.81,
-      "a1": null,
-      "b1": null,
-      "gap_direction": null,
-      "x1": null,
-      "x2": null,
-      "x3": null,
-      "x4": null,
-      "x5": null,
+      "a1": 424.65,
+      "b1": 420.12,
+      "gap_direction": "down",
+      "x1": 424.38,
+      "x2": 419.22,
+      "x3": -5.16,
+      "x4": -2.58,
+      "x5": 416.64,
       "created_at": "2026-12-04T12:00:33.208787+00:00",
-      "updated_at": "2026-12-04T12:00:32.899856+00:00"
+      "updated_at": "2026-12-04T14:34:21.824243+00:00"
     },
     "AMZN": {
       "id": 215,
@@ -1019,16 +1019,16 @@
       "pivot": 258.31,
       "support": 255.65,
       "resistance": 261.43,
-      "a1": null,
-      "b1": null,
-      "gap_direction": null,
-      "x1": null,
-      "x2": null,
-      "x3": null,
-      "x4": null,
-      "x5": null,
+      "a1": 258.74,
+      "b1": 255.74,
+      "gap_direction": "down",
+      "x1": 258.61,
+      "x2": 255.11,
+      "x3": -3.5,
+      "x4": -1.75,
+      "x5": 253.36,
       "created_at": "2026-12-04T12:00:33.208787+00:00",
-      "updated_at": "2026-12-04T12:00:32.899856+00:00"
+      "updated_at": "2026-12-04T14:34:21.824243+00:00"
     },
     "META": {
       "id": 216,
@@ -1042,16 +1042,16 @@
       "pivot": 629.83,
       "support": 622.68,
       "resistance": 634.65,
-      "a1": null,
-      "b1": null,
-      "gap_direction": null,
-      "x1": null,
-      "x2": null,
-      "x3": null,
-      "x4": null,
-      "x5": null,
+      "a1": 627.51,
+      "b1": 631.17,
+      "gap_direction": "up",
+      "x1": 627.82,
+      "x2": 642.98,
+      "x3": 15.16,
+      "x4": 7.58,
+      "x5": 620.24,
       "created_at": "2026-12-04T12:00:33.208787+00:00",
-      "updated_at": "2026-12-04T12:00:32.899856+00:00"
+      "updated_at": "2026-12-04T14:34:21.824243+00:00"
     }
   }
 }
