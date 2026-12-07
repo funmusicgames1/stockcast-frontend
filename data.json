@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-07T07:00:41-0500",
+  "generated_at": "2026-12-07T07:03:09-0500",
   "today": {
     "date": "2026-12-07",
     "claude": {
@@ -9,10 +9,232 @@
       "available": false
     },
     "gemini": {
-      "market_summary": null,
-      "winners": [],
-      "losers": [],
-      "available": false
+      "market_summary": "Macro fears over AI profitability and collapsing crypto asset values drive tech volatility and sector divergence.",
+      "winners": [
+        {
+          "rank": 1,
+          "ticker": "NET",
+          "company": "Cloudflare, Inc.",
+          "sector": "Technology",
+          "predicted_change_pct": 5.4,
+          "reason": "Strong ongoing weekly momentum continuation",
+          "prev_close": 384.01,
+          "open_price": null,
+          "gap_pct": null
+        },
+        {
+          "rank": 2,
+          "ticker": "PANW",
+          "company": "Palo Alto Networks, Inc.",
+          "sector": "Technology",
+          "predicted_change_pct": 4.8,
+          "reason": "High momentum relative strength in tech",
+          "prev_close": 466.61,
+          "open_price": null,
+          "gap_pct": null
+        },
+        {
+          "rank": 3,
+          "ticker": "SNOW",
+          "company": "Snowflake Inc.",
+          "sector": "Technology",
+          "predicted_change_pct": 4.2,
+          "reason": "Positive volume ratio and strong momentum",
+          "prev_close": 293.19,
+          "open_price": null,
+          "gap_pct": null
+        },
+        {
+          "rank": 4,
+          "ticker": "ZS",
+          "company": "Zscaler, Inc.",
+          "sector": "Technology",
+          "predicted_change_pct": 3.9,
+          "reason": "Robust weekly momentum despite macro headwinds",
+          "prev_close": 296.94,
+          "open_price": null,
+          "gap_pct": null
+        },
+        {
+          "rank": 5,
+          "ticker": "MRNA",
+          "company": "Moderna, Inc.",
+          "sector": "Healthcare",
+          "predicted_change_pct": 3.6,
+          "reason": "High momentum score and healthcare strength",
+          "prev_close": 253.34,
+          "open_price": null,
+          "gap_pct": null
+        },
+        {
+          "rank": 6,
+          "ticker": "OKTA",
+          "company": "Okta, Inc.",
+          "sector": "Technology",
+          "predicted_change_pct": 3.2,
+          "reason": "Strong recent breakout momentum trends",
+          "prev_close": 228.41,
+          "open_price": null,
+          "gap_pct": null
+        },
+        {
+          "rank": 7,
+          "ticker": "IBM",
+          "company": "International Business Machines Corporation",
+          "sector": "Technology",
+          "predicted_change_pct": 2.8,
+          "reason": "High volume ratio and strong momentum",
+          "prev_close": 270.61,
+          "open_price": null,
+          "gap_pct": null
+        },
+        {
+          "rank": 8,
+          "ticker": "REGN",
+          "company": "Regeneron Pharmaceuticals, Inc.",
+          "sector": "Healthcare",
+          "predicted_change_pct": 2.5,
+          "reason": "Strong defensive healthcare momentum",
+          "prev_close": 1018.84,
+          "open_price": null,
+          "gap_pct": null
+        },
+        {
+          "rank": 9,
+          "ticker": "VRTX",
+          "company": "Vertex Pharmaceuticals Incorporated",
+          "sector": "Healthcare",
+          "predicted_change_pct": 2.2,
+          "reason": "Solid momentum and sector tailwinds",
+          "prev_close": 547.34,
+          "open_price": null,
+          "gap_pct": null
+        },
+        {
+          "rank": 10,
+          "ticker": "F",
+          "company": "Ford Motor Company",
+          "sector": "Consumer Cyclical",
+          "predicted_change_pct": 2.0,
+          "reason": "Elevated volume and prior session bounce",
+          "prev_close": 11.98,
+          "open_price": null,
+          "gap_pct": null
+        }
+      ],
+      "losers": [
+        {
+          "rank": 1,
+          "ticker": "MARA",
+          "company": "Mara Holdings, Inc.",
+          "sector": "Financial",
+          "predicted_change_pct": -9.8,
+          "reason": "Bitcoin crash drives severe crypto selloff",
+          "prev_close": 5.08,
+          "open_price": null,
+          "gap_pct": null
+        },
+        {
+          "rank": 2,
+          "ticker": "ORCL",
+          "company": "Oracle Corporation",
+          "sector": "Technology",
+          "predicted_change_pct": -8.5,
+          "reason": "High volume capitulation and weak momentum",
+          "prev_close": 97.52,
+          "open_price": null,
+          "gap_pct": null
+        },
+        {
+          "rank": 3,
+          "ticker": "CLSK",
+          "company": "CleanSpark, Inc.",
+          "sector": "Financial",
+          "predicted_change_pct": -7.9,
+          "reason": "Crypto market wreckage spills over heavily",
+          "prev_close": 4.97,
+          "open_price": null,
+          "gap_pct": null
+        },
+        {
+          "rank": 4,
+          "ticker": "NVDA",
+          "company": "NVIDIA Corporation",
+          "sector": "Technology",
+          "predicted_change_pct": -7.2,
+          "reason": "AI profitability concerns spark sharp decline",
+          "prev_close": 138.81,
+          "open_price": null,
+          "gap_pct": null
+        },
+        {
+          "rank": 5,
+          "ticker": "COIN",
+          "company": "Coinbase Global, Inc.",
+          "sector": "Financial",
+          "predicted_change_pct": -6.8,
+          "reason": "Bleak digital economy outlook crushes crypto",
+          "prev_close": 91.32,
+          "open_price": null,
+          "gap_pct": null
+        },
+        {
+          "rank": 6,
+          "ticker": "MDB",
+          "company": "MongoDB, Inc.",
+          "sector": "Technology",
+          "predicted_change_pct": -6.1,
+          "reason": "Heavy volume selling and weak momentum",
+          "prev_close": 260.09,
+          "open_price": null,
+          "gap_pct": null
+        },
+        {
+          "rank": 7,
+          "ticker": "AVGO",
+          "company": "Broadcom Inc.",
+          "sector": "Technology",
+          "predicted_change_pct": -5.5,
+          "reason": "AI-fueled tech volatility hits hard",
+          "prev_close": 317.18,
+          "open_price": null,
+          "gap_pct": null
+        },
+        {
+          "rank": 8,
+          "ticker": "MSFT",
+          "company": "Microsoft Corporation",
+          "sector": "Technology",
+          "predicted_change_pct": -5.1,
+          "reason": "AI risk warnings trigger severe drop",
+          "prev_close": 450.0,
+          "open_price": null,
+          "gap_pct": null
+        },
+        {
+          "rank": 9,
+          "ticker": "AMD",
+          "company": "Advanced Micro Devices, Inc.",
+          "sector": "Technology",
+          "predicted_change_pct": -4.6,
+          "reason": "Semiconductor weakness driven by AI fears",
+          "prev_close": 451.14,
+          "open_price": null,
+          "gap_pct": null
+        },
+        {
+          "rank": 10,
+          "ticker": "NOW",
+          "company": "ServiceNow, Inc.",
+          "sector": "Technology",
+          "predicted_change_pct": -4.1,
+          "reason": "Zero momentum score amid tech rout",
+          "prev_close": 84.46,
+          "open_price": null,
+          "gap_pct": null
+        }
+      ],
+      "available": true
     }
   },
   "yesterday": {
@@ -691,7 +913,1708 @@
       "direction": "down"
     }
   },
-  "full_ranked_list": [],
+  "full_ranked_list": [
+    {
+      "ticker": "NET",
+      "current_price": 384.01,
+      "daily_change_pct": 2.77,
+      "weekly_change_pct": 29.39,
+      "monthly_change_pct": 44.05,
+      "volume_ratio": 1.37,
+      "momentum_score": 93.9,
+      "composite_score": 59.3
+    },
+    {
+      "ticker": "PANW",
+      "current_price": 466.61,
+      "daily_change_pct": 1.02,
+      "weekly_change_pct": 27.22,
+      "monthly_change_pct": 34.07,
+      "volume_ratio": 1.05,
+      "momentum_score": 85.1,
+      "composite_score": 53.52
+    },
+    {
+      "ticker": "ZS",
+      "current_price": 296.94,
+      "daily_change_pct": -1.92,
+      "weekly_change_pct": 23.99,
+      "monthly_change_pct": 32.3,
+      "volume_ratio": 0.65,
+      "momentum_score": 70.4,
+      "composite_score": 44.5
+    },
+    {
+      "ticker": "CRWD",
+      "current_price": 267.31,
+      "daily_change_pct": -1.59,
+      "weekly_change_pct": 23.07,
+      "monthly_change_pct": 10.92,
+      "volume_ratio": 0.92,
+      "momentum_score": 68.0,
+      "composite_score": 43.8
+    },
+    {
+      "ticker": "BIIB",
+      "current_price": 301.54,
+      "daily_change_pct": -2.18,
+      "weekly_change_pct": 14.13,
+      "monthly_change_pct": 18.5,
+      "volume_ratio": 1.45,
+      "momentum_score": 69.1,
+      "composite_score": 40.47
+    },
+    {
+      "ticker": "MRNA",
+      "current_price": 253.34,
+      "daily_change_pct": 3.0,
+      "weekly_change_pct": 10.8,
+      "monthly_change_pct": -1.95,
+      "volume_ratio": 0.77,
+      "momentum_score": 78.1,
+      "composite_score": 40.03
+    },
+    {
+      "ticker": "SNOW",
+      "current_price": 293.19,
+      "daily_change_pct": 3.38,
+      "weekly_change_pct": 6.12,
+      "monthly_change_pct": 0.89,
+      "volume_ratio": 1.29,
+      "momentum_score": 80.0,
+      "composite_score": 39.54
+    },
+    {
+      "ticker": "NEM",
+      "current_price": 114.43,
+      "daily_change_pct": 3.24,
+      "weekly_change_pct": 7.07,
+      "monthly_change_pct": -2.86,
+      "volume_ratio": 1.04,
+      "momentum_score": 77.5,
+      "composite_score": 38.36
+    },
+    {
+      "ticker": "BMY",
+      "current_price": 64.88,
+      "daily_change_pct": 2.77,
+      "weekly_change_pct": 6.15,
+      "monthly_change_pct": 1.07,
+      "volume_ratio": 1.19,
+      "momentum_score": 77.2,
+      "composite_score": 38.14
+    },
+    {
+      "ticker": "OKTA",
+      "current_price": 228.41,
+      "daily_change_pct": -1.62,
+      "weekly_change_pct": 10.1,
+      "monthly_change_pct": 19.56,
+      "volume_ratio": 0.85,
+      "momentum_score": 71.9,
+      "composite_score": 37.37
+    },
+    {
+      "ticker": "IBM",
+      "current_price": 270.61,
+      "daily_change_pct": -1.48,
+      "weekly_change_pct": 9.08,
+      "monthly_change_pct": 7.14,
+      "volume_ratio": 1.56,
+      "momentum_score": 67.5,
+      "composite_score": 37.13
+    },
+    {
+      "ticker": "AMC",
+      "current_price": 3.29,
+      "daily_change_pct": 7.52,
+      "weekly_change_pct": 4.78,
+      "monthly_change_pct": -6.53,
+      "volume_ratio": 1.28,
+      "momentum_score": 73.0,
+      "composite_score": 35.91
+    },
+    {
+      "ticker": "NOC",
+      "current_price": 586.8,
+      "daily_change_pct": 0.2,
+      "weekly_change_pct": 4.97,
+      "monthly_change_pct": 12.19,
+      "volume_ratio": 0.76,
+      "momentum_score": 73.1,
+      "composite_score": 34.5
+    },
+    {
+      "ticker": "REGN",
+      "current_price": 1018.84,
+      "daily_change_pct": 1.74,
+      "weekly_change_pct": 2.69,
+      "monthly_change_pct": 9.59,
+      "volume_ratio": 1.1,
+      "momentum_score": 73.7,
+      "composite_score": 34.39
+    },
+    {
+      "ticker": "MO",
+      "current_price": 79.28,
+      "daily_change_pct": 2.79,
+      "weekly_change_pct": 3.11,
+      "monthly_change_pct": 1.63,
+      "volume_ratio": 1.16,
+      "momentum_score": 71.8,
+      "composite_score": 34.07
+    },
+    {
+      "ticker": "HUT",
+      "current_price": 59.13,
+      "daily_change_pct": -7.97,
+      "weekly_change_pct": 12.71,
+      "monthly_change_pct": 20.82,
+      "volume_ratio": 0.68,
+      "momentum_score": 60,
+      "composite_score": 33.67
+    },
+    {
+      "ticker": "LMT",
+      "current_price": 627.11,
+      "daily_change_pct": 1.43,
+      "weekly_change_pct": 4.12,
+      "monthly_change_pct": 6.01,
+      "volume_ratio": 0.81,
+      "momentum_score": 71.4,
+      "composite_score": 33.46
+    },
+    {
+      "ticker": "LYV",
+      "current_price": 191.65,
+      "daily_change_pct": 1.19,
+      "weekly_change_pct": 5.08,
+      "monthly_change_pct": 4.62,
+      "volume_ratio": 0.58,
+      "momentum_score": 70.7,
+      "composite_score": 33.07
+    },
+    {
+      "ticker": "CVS",
+      "current_price": 86.05,
+      "daily_change_pct": 0.87,
+      "weekly_change_pct": 4.16,
+      "monthly_change_pct": 7.62,
+      "volume_ratio": 0.77,
+      "momentum_score": 70.3,
+      "composite_score": 32.93
+    },
+    {
+      "ticker": "UPS",
+      "current_price": 119.1,
+      "daily_change_pct": -0.03,
+      "weekly_change_pct": 5.74,
+      "monthly_change_pct": 5.73,
+      "volume_ratio": 0.84,
+      "momentum_score": 67.1,
+      "composite_score": 32.8
+    },
+    {
+      "ticker": "DDOG",
+      "current_price": 186.54,
+      "daily_change_pct": -2.09,
+      "weekly_change_pct": 12.54,
+      "monthly_change_pct": -1.16,
+      "volume_ratio": 1.26,
+      "momentum_score": 53.4,
+      "composite_score": 32.66
+    },
+    {
+      "ticker": "CVNA",
+      "current_price": 73.18,
+      "daily_change_pct": 3.01,
+      "weekly_change_pct": 4.42,
+      "monthly_change_pct": -5.65,
+      "volume_ratio": 0.89,
+      "momentum_score": 68.3,
+      "composite_score": 32.64
+    },
+    {
+      "ticker": "VZ",
+      "current_price": 48.45,
+      "daily_change_pct": 2.15,
+      "weekly_change_pct": 1.91,
+      "monthly_change_pct": 4.94,
+      "volume_ratio": 1.17,
+      "momentum_score": 69.5,
+      "composite_score": 32.46
+    },
+    {
+      "ticker": "BEAM",
+      "current_price": 27.77,
+      "daily_change_pct": -2.6,
+      "weekly_change_pct": 15.52,
+      "monthly_change_pct": -0.07,
+      "volume_ratio": 0.69,
+      "momentum_score": 52.0,
+      "composite_score": 32.18
+    },
+    {
+      "ticker": "VLO",
+      "current_price": 356.38,
+      "daily_change_pct": -0.13,
+      "weekly_change_pct": 8.19,
+      "monthly_change_pct": -2.1,
+      "volume_ratio": 0.66,
+      "momentum_score": 62.2,
+      "composite_score": 31.77
+    },
+    {
+      "ticker": "VRTX",
+      "current_price": 547.34,
+      "daily_change_pct": 2.74,
+      "weekly_change_pct": 2.39,
+      "monthly_change_pct": -0.31,
+      "volume_ratio": 0.87,
+      "momentum_score": 68.2,
+      "composite_score": 31.32
+    },
+    {
+      "ticker": "LLY",
+      "current_price": 1424.07,
+      "daily_change_pct": 2.38,
+      "weekly_change_pct": 2.28,
+      "monthly_change_pct": 0.55,
+      "volume_ratio": 0.97,
+      "momentum_score": 67.0,
+      "composite_score": 31.08
+    },
+    {
+      "ticker": "RTX",
+      "current_price": 206.26,
+      "daily_change_pct": 0.37,
+      "weekly_change_pct": 3.92,
+      "monthly_change_pct": 4.34,
+      "volume_ratio": 0.9,
+      "momentum_score": 64.1,
+      "composite_score": 30.69
+    },
+    {
+      "ticker": "GD",
+      "current_price": 377.11,
+      "daily_change_pct": 0.79,
+      "weekly_change_pct": 3.78,
+      "monthly_change_pct": 3.35,
+      "volume_ratio": 0.82,
+      "momentum_score": 64.9,
+      "composite_score": 30.69
+    },
+    {
+      "ticker": "TGT",
+      "current_price": 176.84,
+      "daily_change_pct": 0.51,
+      "weekly_change_pct": 2.83,
+      "monthly_change_pct": 9.19,
+      "volume_ratio": 0.65,
+      "momentum_score": 67.4,
+      "composite_score": 30.61
+    },
+    {
+      "ticker": "AMT",
+      "current_price": 187.78,
+      "daily_change_pct": 3.3,
+      "weekly_change_pct": 1.54,
+      "monthly_change_pct": -3.63,
+      "volume_ratio": 1.02,
+      "momentum_score": 66.0,
+      "composite_score": 30.38
+    },
+    {
+      "ticker": "HUM",
+      "current_price": 429.61,
+      "daily_change_pct": -0.5,
+      "weekly_change_pct": 5.96,
+      "monthly_change_pct": 2.92,
+      "volume_ratio": 0.61,
+      "momentum_score": 62.4,
+      "composite_score": 30.37
+    },
+    {
+      "ticker": "TTWO",
+      "current_price": 232.38,
+      "daily_change_pct": 1.39,
+      "weekly_change_pct": 0.94,
+      "monthly_change_pct": 11.24,
+      "volume_ratio": 0.5,
+      "momentum_score": 70.1,
+      "composite_score": 30.1
+    },
+    {
+      "ticker": "CCI",
+      "current_price": 85.9,
+      "daily_change_pct": 3.74,
+      "weekly_change_pct": 2.02,
+      "monthly_change_pct": -6.8,
+      "volume_ratio": 0.82,
+      "momentum_score": 66.0,
+      "composite_score": 30.07
+    },
+    {
+      "ticker": "AMGN",
+      "current_price": 485.35,
+      "daily_change_pct": 1.64,
+      "weekly_change_pct": 2.38,
+      "monthly_change_pct": 2.02,
+      "volume_ratio": 0.84,
+      "momentum_score": 65.0,
+      "composite_score": 29.95
+    },
+    {
+      "ticker": "VEEV",
+      "current_price": 274.73,
+      "daily_change_pct": 2.71,
+      "weekly_change_pct": 1.15,
+      "monthly_change_pct": -11.56,
+      "volume_ratio": 1.82,
+      "momentum_score": 58.4,
+      "composite_score": 29.51
+    },
+    {
+      "ticker": "DIS",
+      "current_price": 130.03,
+      "daily_change_pct": 0.06,
+      "weekly_change_pct": 2.19,
+      "monthly_change_pct": 9.31,
+      "volume_ratio": 0.82,
+      "momentum_score": 64.0,
+      "composite_score": 29.37
+    },
+    {
+      "ticker": "COST",
+      "current_price": 1105.04,
+      "daily_change_pct": 0.89,
+      "weekly_change_pct": 0.66,
+      "monthly_change_pct": 8.56,
+      "volume_ratio": 0.93,
+      "momentum_score": 64.3,
+      "composite_score": 28.91
+    },
+    {
+      "ticker": "RKLB",
+      "current_price": 55.93,
+      "daily_change_pct": -6.98,
+      "weekly_change_pct": 9.93,
+      "monthly_change_pct": 6.8,
+      "volume_ratio": 0.67,
+      "momentum_score": 51.8,
+      "composite_score": 28.69
+    },
+    {
+      "ticker": "RIOT",
+      "current_price": 18.63,
+      "daily_change_pct": -8.72,
+      "weekly_change_pct": 5.55,
+      "monthly_change_pct": 21.21,
+      "volume_ratio": 0.95,
+      "momentum_score": 56.1,
+      "composite_score": 28.62
+    },
+    {
+      "ticker": "WELL",
+      "current_price": 254.11,
+      "daily_change_pct": 1.34,
+      "weekly_change_pct": 1.77,
+      "monthly_change_pct": 2.82,
+      "volume_ratio": 0.75,
+      "momentum_score": 63.1,
+      "composite_score": 28.55
+    },
+    {
+      "ticker": "PG",
+      "current_price": 175.88,
+      "daily_change_pct": 0.42,
+      "weekly_change_pct": 1.75,
+      "monthly_change_pct": 5.12,
+      "volume_ratio": 0.97,
+      "momentum_score": 60.7,
+      "composite_score": 28.24
+    },
+    {
+      "ticker": "F",
+      "current_price": 11.98,
+      "daily_change_pct": 5.83,
+      "weekly_change_pct": -2.84,
+      "monthly_change_pct": -4.3,
+      "volume_ratio": 1.52,
+      "momentum_score": 62.6,
+      "composite_score": 27.9
+    },
+    {
+      "ticker": "MCD",
+      "current_price": 284.64,
+      "daily_change_pct": 1.3,
+      "weekly_change_pct": 1.42,
+      "monthly_change_pct": 2.29,
+      "volume_ratio": 0.75,
+      "momentum_score": 61.6,
+      "composite_score": 27.74
+    },
+    {
+      "ticker": "BILL",
+      "current_price": 61.99,
+      "daily_change_pct": -0.11,
+      "weekly_change_pct": 0.42,
+      "monthly_change_pct": 19.51,
+      "volume_ratio": 0.45,
+      "momentum_score": 65.3,
+      "composite_score": 27.72
+    },
+    {
+      "ticker": "FCX",
+      "current_price": 54.06,
+      "daily_change_pct": 0.45,
+      "weekly_change_pct": 6.48,
+      "monthly_change_pct": -13.64,
+      "volume_ratio": 1.06,
+      "momentum_score": 51.5,
+      "composite_score": 27.67
+    },
+    {
+      "ticker": "GE",
+      "current_price": 336.82,
+      "daily_change_pct": -0.8,
+      "weekly_change_pct": 3.98,
+      "monthly_change_pct": 2.24,
+      "volume_ratio": 0.88,
+      "momentum_score": 56.2,
+      "composite_score": 27.51
+    },
+    {
+      "ticker": "MRK",
+      "current_price": 144.56,
+      "daily_change_pct": 1.27,
+      "weekly_change_pct": 2.29,
+      "monthly_change_pct": -3.86,
+      "volume_ratio": 1.09,
+      "momentum_score": 57.1,
+      "composite_score": 27.48
+    },
+    {
+      "ticker": "LOW",
+      "current_price": 239.53,
+      "daily_change_pct": 0.61,
+      "weekly_change_pct": 1.3,
+      "monthly_change_pct": 4.42,
+      "volume_ratio": 0.79,
+      "momentum_score": 60.1,
+      "composite_score": 27.19
+    },
+    {
+      "ticker": "MPC",
+      "current_price": 376.21,
+      "daily_change_pct": 0.11,
+      "weekly_change_pct": 4.56,
+      "monthly_change_pct": -3.93,
+      "volume_ratio": 0.71,
+      "momentum_score": 55.8,
+      "composite_score": 27.19
+    },
+    {
+      "ticker": "PSX",
+      "current_price": 251.83,
+      "daily_change_pct": 0.24,
+      "weekly_change_pct": 4.01,
+      "monthly_change_pct": -2.51,
+      "volume_ratio": 0.65,
+      "momentum_score": 56.7,
+      "composite_score": 27.04
+    },
+    {
+      "ticker": "FDX",
+      "current_price": 324.28,
+      "daily_change_pct": -0.19,
+      "weekly_change_pct": 4.07,
+      "monthly_change_pct": -1.55,
+      "volume_ratio": 0.72,
+      "momentum_score": 55.6,
+      "composite_score": 26.84
+    },
+    {
+      "ticker": "PFE",
+      "current_price": 28.86,
+      "daily_change_pct": 1.91,
+      "weekly_change_pct": 1.19,
+      "monthly_change_pct": -4.9,
+      "volume_ratio": 1.01,
+      "momentum_score": 57.0,
+      "composite_score": 26.54
+    },
+    {
+      "ticker": "ITW",
+      "current_price": 288.23,
+      "daily_change_pct": 0.9,
+      "weekly_change_pct": 1.44,
+      "monthly_change_pct": -1.78,
+      "volume_ratio": 1.07,
+      "momentum_score": 55.6,
+      "composite_score": 26.31
+    },
+    {
+      "ticker": "DE",
+      "current_price": 670.16,
+      "daily_change_pct": 0.66,
+      "weekly_change_pct": 2.43,
+      "monthly_change_pct": -0.94,
+      "volume_ratio": 0.6,
+      "momentum_score": 57.2,
+      "composite_score": 26.14
+    },
+    {
+      "ticker": "GM",
+      "current_price": 84.39,
+      "daily_change_pct": 3.67,
+      "weekly_change_pct": -0.73,
+      "monthly_change_pct": -8.5,
+      "volume_ratio": 1.01,
+      "momentum_score": 58.4,
+      "composite_score": 25.95
+    },
+    {
+      "ticker": "GILD",
+      "current_price": 174.92,
+      "daily_change_pct": 1.82,
+      "weekly_change_pct": -1.18,
+      "monthly_change_pct": 0.25,
+      "volume_ratio": 1.28,
+      "momentum_score": 57.0,
+      "composite_score": 25.93
+    },
+    {
+      "ticker": "O",
+      "current_price": 60.25,
+      "daily_change_pct": 1.09,
+      "weekly_change_pct": 0.02,
+      "monthly_change_pct": 2.2,
+      "volume_ratio": 0.92,
+      "momentum_score": 57.7,
+      "composite_score": 25.85
+    },
+    {
+      "ticker": "CAT",
+      "current_price": 586.44,
+      "daily_change_pct": -1.62,
+      "weekly_change_pct": 4.4,
+      "monthly_change_pct": -0.82,
+      "volume_ratio": 0.83,
+      "momentum_score": 49.9,
+      "composite_score": 25.09
+    },
+    {
+      "ticker": "MU",
+      "current_price": 727.08,
+      "daily_change_pct": -4.47,
+      "weekly_change_pct": 12.39,
+      "monthly_change_pct": -8.57,
+      "volume_ratio": 0.99,
+      "momentum_score": 36.4,
+      "composite_score": 24.96
+    },
+    {
+      "ticker": "SPOT",
+      "current_price": 630.52,
+      "daily_change_pct": 0.1,
+      "weekly_change_pct": 1.63,
+      "monthly_change_pct": 0.46,
+      "volume_ratio": 0.72,
+      "momentum_score": 54.2,
+      "composite_score": 24.82
+    },
+    {
+      "ticker": "CI",
+      "current_price": 273.82,
+      "daily_change_pct": 1.71,
+      "weekly_change_pct": 1.21,
+      "monthly_change_pct": -9.82,
+      "volume_ratio": 1.13,
+      "momentum_score": 51.1,
+      "composite_score": 24.56
+    },
+    {
+      "ticker": "NXPI",
+      "current_price": 268.6,
+      "daily_change_pct": -6.35,
+      "weekly_change_pct": 6.09,
+      "monthly_change_pct": 1.35,
+      "volume_ratio": 1.14,
+      "momentum_score": 43.5,
+      "composite_score": 24.47
+    },
+    {
+      "ticker": "EOG",
+      "current_price": 149.91,
+      "daily_change_pct": 0.11,
+      "weekly_change_pct": 0.81,
+      "monthly_change_pct": 1.94,
+      "volume_ratio": 0.74,
+      "momentum_score": 54.1,
+      "composite_score": 24.35
+    },
+    {
+      "ticker": "EQIX",
+      "current_price": 1014.52,
+      "daily_change_pct": -0.23,
+      "weekly_change_pct": 3.01,
+      "monthly_change_pct": -3.27,
+      "volume_ratio": 0.61,
+      "momentum_score": 51.6,
+      "composite_score": 24.28
+    },
+    {
+      "ticker": "AA",
+      "current_price": 37.18,
+      "daily_change_pct": 0.7,
+      "weekly_change_pct": 2.48,
+      "monthly_change_pct": -8.38,
+      "volume_ratio": 0.88,
+      "momentum_score": 50.1,
+      "composite_score": 24.17
+    },
+    {
+      "ticker": "PLTR",
+      "current_price": 177.92,
+      "daily_change_pct": -2.12,
+      "weekly_change_pct": 3.34,
+      "monthly_change_pct": 3.62,
+      "volume_ratio": 0.71,
+      "momentum_score": 49.7,
+      "composite_score": 24.01
+    },
+    {
+      "ticker": "XOM",
+      "current_price": 162.3,
+      "daily_change_pct": 0.58,
+      "weekly_change_pct": 1.32,
+      "monthly_change_pct": -3.51,
+      "volume_ratio": 0.78,
+      "momentum_score": 52.0,
+      "composite_score": 23.93
+    },
+    {
+      "ticker": "MMM",
+      "current_price": 192.04,
+      "daily_change_pct": 0.56,
+      "weekly_change_pct": 0.42,
+      "monthly_change_pct": -0.57,
+      "volume_ratio": 0.77,
+      "momentum_score": 53.1,
+      "composite_score": 23.8
+    },
+    {
+      "ticker": "MRVL",
+      "current_price": 151.91,
+      "daily_change_pct": -5.91,
+      "weekly_change_pct": 8.09,
+      "monthly_change_pct": -4.94,
+      "volume_ratio": 0.93,
+      "momentum_score": 40.1,
+      "composite_score": 23.68
+    },
+    {
+      "ticker": "PLD",
+      "current_price": 128.37,
+      "daily_change_pct": 0.34,
+      "weekly_change_pct": 1.12,
+      "monthly_change_pct": -2.28,
+      "volume_ratio": 0.77,
+      "momentum_score": 51.6,
+      "composite_score": 23.62
+    },
+    {
+      "ticker": "KO",
+      "current_price": 95.72,
+      "daily_change_pct": 0.92,
+      "weekly_change_pct": -1.18,
+      "monthly_change_pct": 0.47,
+      "volume_ratio": 1.06,
+      "momentum_score": 52.7,
+      "composite_score": 23.55
+    },
+    {
+      "ticker": "LUV",
+      "current_price": 47.23,
+      "daily_change_pct": 0.21,
+      "weekly_change_pct": 0.04,
+      "monthly_change_pct": 1.74,
+      "volume_ratio": 0.77,
+      "momentum_score": 52.9,
+      "composite_score": 23.49
+    },
+    {
+      "ticker": "SBUX",
+      "current_price": 109.37,
+      "daily_change_pct": -0.03,
+      "weekly_change_pct": 0.52,
+      "monthly_change_pct": 0.29,
+      "volume_ratio": 0.82,
+      "momentum_score": 51.2,
+      "composite_score": 23.25
+    },
+    {
+      "ticker": "CL",
+      "current_price": 99.08,
+      "daily_change_pct": 0.63,
+      "weekly_change_pct": -0.68,
+      "monthly_change_pct": 0.32,
+      "volume_ratio": 0.9,
+      "momentum_score": 52.1,
+      "composite_score": 23.13
+    },
+    {
+      "ticker": "SPG",
+      "current_price": 232.59,
+      "daily_change_pct": 0.89,
+      "weekly_change_pct": -1.14,
+      "monthly_change_pct": 1.79,
+      "volume_ratio": 0.66,
+      "momentum_score": 54.0,
+      "composite_score": 22.9
+    },
+    {
+      "ticker": "T",
+      "current_price": 22.9,
+      "daily_change_pct": 0.04,
+      "weekly_change_pct": -1.34,
+      "monthly_change_pct": 4.9,
+      "volume_ratio": 0.91,
+      "momentum_score": 52.4,
+      "composite_score": 22.89
+    },
+    {
+      "ticker": "LIN",
+      "current_price": 528.92,
+      "daily_change_pct": 0.15,
+      "weekly_change_pct": -0.39,
+      "monthly_change_pct": 1.11,
+      "volume_ratio": 0.88,
+      "momentum_score": 51.1,
+      "composite_score": 22.85
+    },
+    {
+      "ticker": "MA",
+      "current_price": 668.06,
+      "daily_change_pct": 0.18,
+      "weekly_change_pct": 0.16,
+      "monthly_change_pct": -0.69,
+      "volume_ratio": 0.83,
+      "momentum_score": 50.6,
+      "composite_score": 22.83
+    },
+    {
+      "ticker": "GOOGL",
+      "current_price": 285.39,
+      "daily_change_pct": -2.17,
+      "weekly_change_pct": 3.79,
+      "monthly_change_pct": -1.23,
+      "volume_ratio": 0.77,
+      "momentum_score": 45.5,
+      "composite_score": 22.78
+    },
+    {
+      "ticker": "MAR",
+      "current_price": 423.03,
+      "daily_change_pct": -0.24,
+      "weekly_change_pct": 0.48,
+      "monthly_change_pct": -0.26,
+      "volume_ratio": 0.86,
+      "momentum_score": 49.5,
+      "composite_score": 22.67
+    },
+    {
+      "ticker": "TSLA",
+      "current_price": 410.65,
+      "daily_change_pct": -3.32,
+      "weekly_change_pct": 2.66,
+      "monthly_change_pct": 6.61,
+      "volume_ratio": 0.97,
+      "momentum_score": 45.3,
+      "composite_score": 22.63
+    },
+    {
+      "ticker": "COP",
+      "current_price": 137.33,
+      "daily_change_pct": -0.13,
+      "weekly_change_pct": 0.39,
+      "monthly_change_pct": 0.94,
+      "volume_ratio": 0.65,
+      "momentum_score": 51.1,
+      "composite_score": 22.62
+    },
+    {
+      "ticker": "HSY",
+      "current_price": 178.56,
+      "daily_change_pct": 0.9,
+      "weekly_change_pct": -2.3,
+      "monthly_change_pct": 3.19,
+      "volume_ratio": 0.9,
+      "momentum_score": 53.1,
+      "composite_score": 22.56
+    },
+    {
+      "ticker": "HON",
+      "current_price": 232.74,
+      "daily_change_pct": -1.93,
+      "weekly_change_pct": 1.86,
+      "monthly_change_pct": 2.19,
+      "volume_ratio": 0.97,
+      "momentum_score": 46.3,
+      "composite_score": 22.55
+    },
+    {
+      "ticker": "V",
+      "current_price": 430.97,
+      "daily_change_pct": 0.15,
+      "weekly_change_pct": 0.33,
+      "monthly_change_pct": -1.1,
+      "volume_ratio": 0.73,
+      "momentum_score": 50.3,
+      "composite_score": 22.51
+    },
+    {
+      "ticker": "HD",
+      "current_price": 356.79,
+      "daily_change_pct": 0.54,
+      "weekly_change_pct": -0.83,
+      "monthly_change_pct": 1.04,
+      "volume_ratio": 0.68,
+      "momentum_score": 52.1,
+      "composite_score": 22.38
+    },
+    {
+      "ticker": "HLT",
+      "current_price": 369.84,
+      "daily_change_pct": 0.25,
+      "weekly_change_pct": 0.01,
+      "monthly_change_pct": -1.74,
+      "volume_ratio": 0.8,
+      "momentum_score": 49.5,
+      "composite_score": 22.21
+    },
+    {
+      "ticker": "BKNG",
+      "current_price": 150.5,
+      "daily_change_pct": 1.74,
+      "weekly_change_pct": 0.07,
+      "monthly_change_pct": -11.97,
+      "volume_ratio": 1.07,
+      "momentum_score": 46.9,
+      "composite_score": 22.01
+    },
+    {
+      "ticker": "UNH",
+      "current_price": 362.16,
+      "daily_change_pct": -0.22,
+      "weekly_change_pct": 3.06,
+      "monthly_change_pct": -11.53,
+      "volume_ratio": 0.78,
+      "momentum_score": 43.5,
+      "composite_score": 21.58
+    },
+    {
+      "ticker": "RIVN",
+      "current_price": 12.31,
+      "daily_change_pct": 0.82,
+      "weekly_change_pct": 1.07,
+      "monthly_change_pct": -12.45,
+      "volume_ratio": 1.14,
+      "momentum_score": 43.8,
+      "composite_score": 21.58
+    },
+    {
+      "ticker": "CVX",
+      "current_price": 212.31,
+      "daily_change_pct": -0.01,
+      "weekly_change_pct": -0.07,
+      "monthly_change_pct": -1.33,
+      "volume_ratio": 0.65,
+      "momentum_score": 48.5,
+      "composite_score": 21.31
+    },
+    {
+      "ticker": "META",
+      "current_price": 625.7,
+      "daily_change_pct": -0.29,
+      "weekly_change_pct": -0.52,
+      "monthly_change_pct": -0.68,
+      "volume_ratio": 0.92,
+      "momentum_score": 46.8,
+      "composite_score": 21.17
+    },
+    {
+      "ticker": "ETN",
+      "current_price": 342.78,
+      "daily_change_pct": -3.72,
+      "weekly_change_pct": 5.17,
+      "monthly_change_pct": -2.62,
+      "volume_ratio": 0.79,
+      "momentum_score": 39.1,
+      "composite_score": 21.11
+    },
+    {
+      "ticker": "ZM",
+      "current_price": 90.15,
+      "daily_change_pct": -0.84,
+      "weekly_change_pct": 1.07,
+      "monthly_change_pct": -1.57,
+      "volume_ratio": 0.62,
+      "momentum_score": 46.4,
+      "composite_score": 21.06
+    },
+    {
+      "ticker": "JNJ",
+      "current_price": 268.29,
+      "daily_change_pct": 1.48,
+      "weekly_change_pct": -2.62,
+      "monthly_change_pct": -2.42,
+      "volume_ratio": 0.89,
+      "momentum_score": 49.7,
+      "composite_score": 20.98
+    },
+    {
+      "ticker": "AMD",
+      "current_price": 451.14,
+      "daily_change_pct": -8.01,
+      "weekly_change_pct": 6.27,
+      "monthly_change_pct": -7.7,
+      "volume_ratio": 0.8,
+      "momentum_score": 34.8,
+      "composite_score": 20.08
+    },
+    {
+      "ticker": "OXY",
+      "current_price": 54.56,
+      "daily_change_pct": -0.8,
+      "weekly_change_pct": 0.72,
+      "monthly_change_pct": -4.83,
+      "volume_ratio": 0.78,
+      "momentum_score": 42.6,
+      "composite_score": 19.81
+    },
+    {
+      "ticker": "HAL",
+      "current_price": 31.66,
+      "daily_change_pct": 0.29,
+      "weekly_change_pct": -1.75,
+      "monthly_change_pct": -3.56,
+      "volume_ratio": 0.88,
+      "momentum_score": 44.4,
+      "composite_score": 19.35
+    },
+    {
+      "ticker": "C",
+      "current_price": 116.59,
+      "daily_change_pct": -0.88,
+      "weekly_change_pct": 0.87,
+      "monthly_change_pct": -6.53,
+      "volume_ratio": 0.79,
+      "momentum_score": 40.8,
+      "composite_score": 19.21
+    },
+    {
+      "ticker": "APD",
+      "current_price": 318.48,
+      "daily_change_pct": -1.59,
+      "weekly_change_pct": -0.19,
+      "monthly_change_pct": -0.12,
+      "volume_ratio": 0.88,
+      "momentum_score": 41.5,
+      "composite_score": 19.13
+    },
+    {
+      "ticker": "KLAC",
+      "current_price": 145.65,
+      "daily_change_pct": -5.6,
+      "weekly_change_pct": 3.4,
+      "monthly_change_pct": -2.62,
+      "volume_ratio": 1.06,
+      "momentum_score": 34.2,
+      "composite_score": 18.9
+    },
+    {
+      "ticker": "EDIT",
+      "current_price": 1.91,
+      "daily_change_pct": -2.05,
+      "weekly_change_pct": 4.95,
+      "monthly_change_pct": -29.78,
+      "volume_ratio": 0.62,
+      "momentum_score": 34.6,
+      "composite_score": 18.67
+    },
+    {
+      "ticker": "TJX",
+      "current_price": 138.83,
+      "daily_change_pct": 0.95,
+      "weekly_change_pct": -3.44,
+      "monthly_change_pct": -3.76,
+      "volume_ratio": 0.91,
+      "momentum_score": 44.1,
+      "composite_score": 18.31
+    },
+    {
+      "ticker": "BA",
+      "current_price": 169.49,
+      "daily_change_pct": -2.35,
+      "weekly_change_pct": 1.35,
+      "monthly_change_pct": -4.24,
+      "volume_ratio": 0.87,
+      "momentum_score": 36.7,
+      "composite_score": 18.1
+    },
+    {
+      "ticker": "SPX",
+      "current_price": 7297.07,
+      "daily_change_pct": -1.47,
+      "weekly_change_pct": -0.01,
+      "monthly_change_pct": -5.09,
+      "volume_ratio": 0.94,
+      "momentum_score": 37.5,
+      "composite_score": 17.81
+    },
+    {
+      "ticker": "AMZN",
+      "current_price": 254.52,
+      "daily_change_pct": -1.65,
+      "weekly_change_pct": 0.16,
+      "monthly_change_pct": -4.33,
+      "volume_ratio": 0.84,
+      "momentum_score": 37.8,
+      "composite_score": 17.74
+    },
+    {
+      "ticker": "SPY",
+      "current_price": 728.08,
+      "daily_change_pct": -1.5,
+      "weekly_change_pct": -0.03,
+      "monthly_change_pct": -5.05,
+      "volume_ratio": 0.91,
+      "momentum_score": 37.4,
+      "composite_score": 17.67
+    },
+    {
+      "ticker": "INTC",
+      "current_price": 58.51,
+      "daily_change_pct": -7.22,
+      "weekly_change_pct": 1.93,
+      "monthly_change_pct": 0.41,
+      "volume_ratio": 0.91,
+      "momentum_score": 34.3,
+      "composite_score": 17.61
+    },
+    {
+      "ticker": "IREN",
+      "current_price": 14.48,
+      "daily_change_pct": -11.17,
+      "weekly_change_pct": 6.39,
+      "monthly_change_pct": -33.3,
+      "volume_ratio": 0.86,
+      "momentum_score": 27.8,
+      "composite_score": 17.53
+    },
+    {
+      "ticker": "SRPT",
+      "current_price": 15.24,
+      "daily_change_pct": -1.42,
+      "weekly_change_pct": 2.21,
+      "monthly_change_pct": -19.75,
+      "volume_ratio": 0.97,
+      "momentum_score": 32.3,
+      "composite_score": 17.16
+    },
+    {
+      "ticker": "PEP",
+      "current_price": 138.17,
+      "daily_change_pct": 0.1,
+      "weekly_change_pct": -3.42,
+      "monthly_change_pct": -1.94,
+      "volume_ratio": 0.82,
+      "momentum_score": 41.7,
+      "composite_score": 17.09
+    },
+    {
+      "ticker": "ABT",
+      "current_price": 103.81,
+      "daily_change_pct": 1.66,
+      "weekly_change_pct": -3.94,
+      "monthly_change_pct": -10.13,
+      "volume_ratio": 1.04,
+      "momentum_score": 40.3,
+      "composite_score": 16.88
+    },
+    {
+      "ticker": "AAPL",
+      "current_price": 345.87,
+      "daily_change_pct": -0.28,
+      "weekly_change_pct": -3.53,
+      "monthly_change_pct": -0.97,
+      "volume_ratio": 0.81,
+      "momentum_score": 40.6,
+      "composite_score": 16.55
+    },
+    {
+      "ticker": "WFC",
+      "current_price": 80.59,
+      "daily_change_pct": -0.58,
+      "weekly_change_pct": -2.05,
+      "monthly_change_pct": -7.28,
+      "volume_ratio": 1.08,
+      "momentum_score": 35.7,
+      "composite_score": 16.29
+    },
+    {
+      "ticker": "WMT",
+      "current_price": 126.76,
+      "daily_change_pct": 0.57,
+      "weekly_change_pct": -4.78,
+      "monthly_change_pct": -1.87,
+      "volume_ratio": 0.83,
+      "momentum_score": 41.4,
+      "composite_score": 16.18
+    },
+    {
+      "ticker": "QQQ",
+      "current_price": 654.41,
+      "daily_change_pct": -2.64,
+      "weekly_change_pct": 0.53,
+      "monthly_change_pct": -5.43,
+      "volume_ratio": 0.94,
+      "momentum_score": 32.4,
+      "composite_score": 16.1
+    },
+    {
+      "ticker": "PYPL",
+      "current_price": 57.51,
+      "daily_change_pct": -0.66,
+      "weekly_change_pct": -2.52,
+      "monthly_change_pct": -4.24,
+      "volume_ratio": 0.81,
+      "momentum_score": 37.4,
+      "composite_score": 15.88
+    },
+    {
+      "ticker": "AVGO",
+      "current_price": 317.18,
+      "daily_change_pct": -7.82,
+      "weekly_change_pct": 1.55,
+      "monthly_change_pct": -2.55,
+      "volume_ratio": 0.91,
+      "momentum_score": 30.5,
+      "composite_score": 15.86
+    },
+    {
+      "ticker": "ISRG",
+      "current_price": 421.63,
+      "daily_change_pct": 0.63,
+      "weekly_change_pct": -1.99,
+      "monthly_change_pct": -12.54,
+      "volume_ratio": 0.73,
+      "momentum_score": 36.6,
+      "composite_score": 15.64
+    },
+    {
+      "ticker": "DASH",
+      "current_price": 171.39,
+      "daily_change_pct": -1.8,
+      "weekly_change_pct": 2.08,
+      "monthly_change_pct": -13.7,
+      "volume_ratio": 0.55,
+      "momentum_score": 31.5,
+      "composite_score": 15.5
+    },
+    {
+      "ticker": "CORZ",
+      "current_price": 11.71,
+      "daily_change_pct": -7.36,
+      "weekly_change_pct": 3.08,
+      "monthly_change_pct": -8.23,
+      "volume_ratio": 0.76,
+      "momentum_score": 27.9,
+      "composite_score": 15.29
+    },
+    {
+      "ticker": "BLK",
+      "current_price": 1144.7,
+      "daily_change_pct": -1.18,
+      "weekly_change_pct": -1.91,
+      "monthly_change_pct": -6.51,
+      "volume_ratio": 0.9,
+      "momentum_score": 33.8,
+      "composite_score": 15.07
+    },
+    {
+      "ticker": "DAL",
+      "current_price": 83.38,
+      "daily_change_pct": -0.74,
+      "weekly_change_pct": -1.7,
+      "monthly_change_pct": -6.57,
+      "volume_ratio": 0.51,
+      "momentum_score": 36.3,
+      "composite_score": 15.03
+    },
+    {
+      "ticker": "JPM",
+      "current_price": 317.85,
+      "daily_change_pct": -0.95,
+      "weekly_change_pct": -1.58,
+      "monthly_change_pct": -9.73,
+      "volume_ratio": 0.95,
+      "momentum_score": 32.3,
+      "composite_score": 14.82
+    },
+    {
+      "ticker": "GME",
+      "current_price": 25.2,
+      "daily_change_pct": -0.9,
+      "weekly_change_pct": -4.33,
+      "monthly_change_pct": 0.24,
+      "volume_ratio": 0.84,
+      "momentum_score": 37.1,
+      "composite_score": 14.76
+    },
+    {
+      "ticker": "GS",
+      "current_price": 819.5,
+      "daily_change_pct": -2.74,
+      "weekly_change_pct": 1.41,
+      "monthly_change_pct": -11.17,
+      "volume_ratio": 0.86,
+      "momentum_score": 28.0,
+      "composite_score": 14.63
+    },
+    {
+      "ticker": "SLB",
+      "current_price": 48.43,
+      "daily_change_pct": -1.46,
+      "weekly_change_pct": -1.81,
+      "monthly_change_pct": -5.51,
+      "volume_ratio": 0.74,
+      "momentum_score": 33.5,
+      "composite_score": 14.53
+    },
+    {
+      "ticker": "AFRM",
+      "current_price": 62.9,
+      "daily_change_pct": -1.89,
+      "weekly_change_pct": 1.66,
+      "monthly_change_pct": -16.79,
+      "volume_ratio": 0.65,
+      "momentum_score": 28.9,
+      "composite_score": 14.51
+    },
+    {
+      "ticker": "SCHW",
+      "current_price": 89.89,
+      "daily_change_pct": -0.71,
+      "weekly_change_pct": -4.43,
+      "monthly_change_pct": -3.39,
+      "volume_ratio": 1.12,
+      "momentum_score": 34.2,
+      "composite_score": 14.38
+    },
+    {
+      "ticker": "HCA",
+      "current_price": 470.63,
+      "daily_change_pct": 1.88,
+      "weekly_change_pct": -6.06,
+      "monthly_change_pct": -7.85,
+      "volume_ratio": 0.74,
+      "momentum_score": 39.5,
+      "composite_score": 14.38
+    },
+    {
+      "ticker": "AXP",
+      "current_price": 309.04,
+      "daily_change_pct": -1.28,
+      "weekly_change_pct": -2.33,
+      "monthly_change_pct": -7.08,
+      "volume_ratio": 1.01,
+      "momentum_score": 31.8,
+      "composite_score": 14.35
+    },
+    {
+      "ticker": "WDAY",
+      "current_price": 173.52,
+      "daily_change_pct": 1.74,
+      "weekly_change_pct": -4.62,
+      "monthly_change_pct": -14.03,
+      "volume_ratio": 0.84,
+      "momentum_score": 35.4,
+      "composite_score": 13.91
+    },
+    {
+      "ticker": "ASTS",
+      "current_price": 27.94,
+      "daily_change_pct": -8.06,
+      "weekly_change_pct": 4.06,
+      "monthly_change_pct": -21.56,
+      "volume_ratio": 0.69,
+      "momentum_score": 23.1,
+      "composite_score": 13.75
+    },
+    {
+      "ticker": "UAL",
+      "current_price": 106.96,
+      "daily_change_pct": -1.83,
+      "weekly_change_pct": -1.05,
+      "monthly_change_pct": -7.6,
+      "volume_ratio": 0.58,
+      "momentum_score": 31.2,
+      "composite_score": 13.59
+    },
+    {
+      "ticker": "UPST",
+      "current_price": 17.01,
+      "daily_change_pct": 0.92,
+      "weekly_change_pct": -3.21,
+      "monthly_change_pct": -27.22,
+      "volume_ratio": 0.7,
+      "momentum_score": 33.2,
+      "composite_score": 13.45
+    },
+    {
+      "ticker": "BAC",
+      "current_price": 46.8,
+      "daily_change_pct": -0.78,
+      "weekly_change_pct": -3.98,
+      "monthly_change_pct": -8.74,
+      "volume_ratio": 1.24,
+      "momentum_score": 29.4,
+      "composite_score": 13.09
+    },
+    {
+      "ticker": "UBER",
+      "current_price": 64.56,
+      "daily_change_pct": -1.19,
+      "weekly_change_pct": -3.11,
+      "monthly_change_pct": -7.6,
+      "volume_ratio": 0.94,
+      "momentum_score": 30.2,
+      "composite_score": 13.03
+    },
+    {
+      "ticker": "LRCX",
+      "current_price": 196.5,
+      "daily_change_pct": -6.85,
+      "weekly_change_pct": 2.14,
+      "monthly_change_pct": -11.12,
+      "volume_ratio": 0.81,
+      "momentum_score": 23.2,
+      "composite_score": 12.99
+    },
+    {
+      "ticker": "MS",
+      "current_price": 169.9,
+      "daily_change_pct": -2.2,
+      "weekly_change_pct": -0.57,
+      "monthly_change_pct": -12.41,
+      "volume_ratio": 1.03,
+      "momentum_score": 25.4,
+      "composite_score": 12.91
+    },
+    {
+      "ticker": "GIS",
+      "current_price": 33.51,
+      "daily_change_pct": 0.54,
+      "weekly_change_pct": -6.53,
+      "monthly_change_pct": -6.53,
+      "volume_ratio": 1.05,
+      "momentum_score": 33.1,
+      "composite_score": 12.47
+    },
+    {
+      "ticker": "HOOD",
+      "current_price": 69.06,
+      "daily_change_pct": -5.66,
+      "weekly_change_pct": 1.68,
+      "monthly_change_pct": -20.99,
+      "volume_ratio": 0.98,
+      "momentum_score": 18.4,
+      "composite_score": 11.31
+    },
+    {
+      "ticker": "TXN",
+      "current_price": 282.19,
+      "daily_change_pct": -4.22,
+      "weekly_change_pct": 0.12,
+      "monthly_change_pct": -9.41,
+      "volume_ratio": 0.84,
+      "momentum_score": 20.8,
+      "composite_score": 10.91
+    },
+    {
+      "ticker": "CMCSA",
+      "current_price": 24.45,
+      "daily_change_pct": -1.85,
+      "weekly_change_pct": -6.25,
+      "monthly_change_pct": -1.61,
+      "volume_ratio": 1.25,
+      "momentum_score": 26.7,
+      "composite_score": 10.68
+    },
+    {
+      "ticker": "ADI",
+      "current_price": 350.09,
+      "daily_change_pct": -4.32,
+      "weekly_change_pct": 1.18,
+      "monthly_change_pct": -13.82,
+      "volume_ratio": 0.69,
+      "momentum_score": 18.5,
+      "composite_score": 10.18
+    },
+    {
+      "ticker": "ADBE",
+      "current_price": 218.6,
+      "daily_change_pct": 0.36,
+      "weekly_change_pct": -6.9,
+      "monthly_change_pct": -12.03,
+      "volume_ratio": 1.2,
+      "momentum_score": 26.0,
+      "composite_score": 9.86
+    },
+    {
+      "ticker": "NU",
+      "current_price": 11.99,
+      "daily_change_pct": -1.4,
+      "weekly_change_pct": -7.13,
+      "monthly_change_pct": 0.0,
+      "volume_ratio": 0.8,
+      "momentum_score": 28.8,
+      "composite_score": 9.64
+    },
+    {
+      "ticker": "AMAT",
+      "current_price": 321.6,
+      "daily_change_pct": -6.53,
+      "weekly_change_pct": -0.14,
+      "monthly_change_pct": -12.81,
+      "volume_ratio": 0.81,
+      "momentum_score": 16.9,
+      "composite_score": 9.11
+    },
+    {
+      "ticker": "AAL",
+      "current_price": 12.26,
+      "daily_change_pct": -2.31,
+      "weekly_change_pct": -4.29,
+      "monthly_change_pct": -10.05,
+      "volume_ratio": 0.97,
+      "momentum_score": 19.8,
+      "composite_score": 8.26
+    },
+    {
+      "ticker": "LYFT",
+      "current_price": 16.83,
+      "daily_change_pct": -1.12,
+      "weekly_change_pct": -5.71,
+      "monthly_change_pct": -10.19,
+      "volume_ratio": 0.85,
+      "momentum_score": 22.8,
+      "composite_score": 8.24
+    },
+    {
+      "ticker": "COF",
+      "current_price": 177.09,
+      "daily_change_pct": -1.32,
+      "weekly_change_pct": -4.24,
+      "monthly_change_pct": -13.81,
+      "volume_ratio": 0.74,
+      "momentum_score": 21.1,
+      "composite_score": 8.12
+    },
+    {
+      "ticker": "LI",
+      "current_price": 11.44,
+      "daily_change_pct": -2.47,
+      "weekly_change_pct": -7.89,
+      "monthly_change_pct": -1.21,
+      "volume_ratio": 0.84,
+      "momentum_score": 21.4,
+      "composite_score": 6.35
+    },
+    {
+      "ticker": "DXCM",
+      "current_price": 72.52,
+      "daily_change_pct": 1.37,
+      "weekly_change_pct": -14.83,
+      "monthly_change_pct": -18.04,
+      "volume_ratio": 1.43,
+      "momentum_score": 26.8,
+      "composite_score": 6.11
+    },
+    {
+      "ticker": "HUBS",
+      "current_price": 190.59,
+      "daily_change_pct": -0.43,
+      "weekly_change_pct": -8.13,
+      "monthly_change_pct": -12.02,
+      "volume_ratio": 0.7,
+      "momentum_score": 20.8,
+      "composite_score": 5.54
+    },
+    {
+      "ticker": "SOFI",
+      "current_price": 12.94,
+      "daily_change_pct": -4.01,
+      "weekly_change_pct": -3.22,
+      "monthly_change_pct": -25.55,
+      "volume_ratio": 1.29,
+      "momentum_score": 8.6,
+      "composite_score": 5.38
+    },
+    {
+      "ticker": "NFLX",
+      "current_price": 57.98,
+      "daily_change_pct": -3.01,
+      "weekly_change_pct": -4.84,
+      "monthly_change_pct": -12.67,
+      "volume_ratio": 1.08,
+      "momentum_score": 12.6,
+      "composite_score": 5.38
+    },
+    {
+      "ticker": "CLSK",
+      "current_price": 4.97,
+      "daily_change_pct": -11.41,
+      "weekly_change_pct": -3.5,
+      "monthly_change_pct": -26.91,
+      "volume_ratio": 0.89,
+      "momentum_score": 8.0,
+      "composite_score": 3.77
+    },
+    {
+      "ticker": "MDB",
+      "current_price": 260.09,
+      "daily_change_pct": 0.03,
+      "weekly_change_pct": -18.75,
+      "monthly_change_pct": -20.8,
+      "volume_ratio": 1.73,
+      "momentum_score": 23.8,
+      "composite_score": 3.46
+    },
+    {
+      "ticker": "CRM",
+      "current_price": 180.23,
+      "daily_change_pct": -1.45,
+      "weekly_change_pct": -9.07,
+      "monthly_change_pct": -20.64,
+      "volume_ratio": 1.25,
+      "momentum_score": 12.8,
+      "composite_score": 3.43
+    },
+    {
+      "ticker": "ORCL",
+      "current_price": 97.52,
+      "daily_change_pct": -9.44,
+      "weekly_change_pct": -8.97,
+      "monthly_change_pct": -21.18,
+      "volume_ratio": 1.87,
+      "momentum_score": 4.3,
+      "composite_score": 1.95
+    },
+    {
+      "ticker": "NKE",
+      "current_price": 34.74,
+      "daily_change_pct": -3.69,
+      "weekly_change_pct": -5.85,
+      "monthly_change_pct": -13.22,
+      "volume_ratio": 0.73,
+      "momentum_score": 6.6,
+      "composite_score": 1.32
+    },
+    {
+      "ticker": "QCOM",
+      "current_price": 161.97,
+      "daily_change_pct": -4.18,
+      "weekly_change_pct": -9.15,
+      "monthly_change_pct": -5.96,
+      "volume_ratio": 0.83,
+      "momentum_score": 9.0,
+      "composite_score": 0.6
+    },
+    {
+      "ticker": "TEAM",
+      "current_price": 136.45,
+      "daily_change_pct": -4.13,
+      "weekly_change_pct": -6.51,
+      "monthly_change_pct": -28.14,
+      "volume_ratio": 0.88,
+      "momentum_score": 2.0,
+      "composite_score": -0.47
+    },
+    {
+      "ticker": "MSFT",
+      "current_price": 450.0,
+      "daily_change_pct": -3.66,
+      "weekly_change_pct": -8.69,
+      "monthly_change_pct": -18.88,
+      "volume_ratio": 1.03,
+      "momentum_score": 1.7,
+      "composite_score": -1.44
+    },
+    {
+      "ticker": "XPEV",
+      "current_price": 8.07,
+      "daily_change_pct": -2.06,
+      "weekly_change_pct": -13.04,
+      "monthly_change_pct": -18.07,
+      "volume_ratio": 0.83,
+      "momentum_score": 9.7,
+      "composite_score": -1.45
+    },
+    {
+      "ticker": "NOW",
+      "current_price": 84.46,
+      "daily_change_pct": -3.75,
+      "weekly_change_pct": -8.99,
+      "monthly_change_pct": -22.38,
+      "volume_ratio": 1.09,
+      "momentum_score": 1.3,
+      "composite_score": -1.6
+    },
+    {
+      "ticker": "NVDA",
+      "current_price": 138.81,
+      "daily_change_pct": -7.81,
+      "weekly_change_pct": -7.61,
+      "monthly_change_pct": -30.53,
+      "volume_ratio": 0.9,
+      "momentum_score": 0,
+      "composite_score": -1.87
+    },
+    {
+      "ticker": "COIN",
+      "current_price": 91.32,
+      "daily_change_pct": -6.22,
+      "weekly_change_pct": -14.69,
+      "monthly_change_pct": -39.72,
+      "volume_ratio": 1.62,
+      "momentum_score": 3.1,
+      "composite_score": -2.71
+    },
+    {
+      "ticker": "MARA",
+      "current_price": 5.08,
+      "daily_change_pct": -12.71,
+      "weekly_change_pct": -9.12,
+      "monthly_change_pct": -26.06,
+      "volume_ratio": 0.82,
+      "momentum_score": 0,
+      "composite_score": -3.01
+    },
+    {
+      "ticker": "NIO",
+      "current_price": 2.4,
+      "daily_change_pct": -4.0,
+      "weekly_change_pct": -15.79,
+      "monthly_change_pct": -27.27,
+      "volume_ratio": 1.07,
+      "momentum_score": 0.0,
+      "composite_score": -6.26
+    }
+  ],
   "levels": {
     "QQQ": {
       "id": 223,
