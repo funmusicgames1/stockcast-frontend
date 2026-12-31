@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-31T09:31:36-0500",
+  "generated_at": "2026-12-31T09:34:30-0500",
   "today": {
     "date": "2026-12-31",
     "claude": {
@@ -898,18 +898,18 @@
   },
   "indices": {
     "sp500": {
-      "value": 7317.43,
-      "change_pct": -0.19,
+      "value": 7305.92,
+      "change_pct": -0.35,
       "direction": "down"
     },
     "nasdaq": {
-      "value": 24670.35,
-      "change_pct": -0.24,
+      "value": 24623.65,
+      "change_pct": -0.43,
       "direction": "down"
     },
     "dow": {
-      "value": 49820.64,
-      "change_pct": -0.28,
+      "value": 49762.36,
+      "change_pct": -0.4,
       "direction": "down"
     }
   },
@@ -927,16 +927,16 @@
       "pivot": 670.99,
       "support": 664.06,
       "resistance": 676.56,
-      "a1": null,
-      "b1": null,
-      "gap_direction": null,
-      "x1": null,
-      "x2": null,
-      "x3": null,
-      "x4": null,
-      "x5": null,
+      "a1": 669.55,
+      "b1": 668.35,
+      "gap_direction": "down",
+      "x1": 669.16,
+      "x2": 667.58,
+      "x3": -1.58,
+      "x4": -0.79,
+      "x5": 666.79,
       "created_at": "2026-12-31T12:00:26.553831+00:00",
-      "updated_at": "2026-12-31T12:00:26.117807+00:00"
+      "updated_at": "2026-12-31T14:34:26.299762+00:00"
     },
     "SPY": {
       "id": 410,
@@ -950,16 +950,16 @@
       "pivot": 731.17,
       "support": 725.37,
       "resistance": 735.42,
-      "a1": null,
-      "b1": null,
-      "gap_direction": null,
-      "x1": null,
-      "x2": null,
-      "x3": null,
-      "x4": null,
-      "x5": null,
+      "a1": 729.58,
+      "b1": 728.33,
+      "gap_direction": "down",
+      "x1": 729.1,
+      "x2": 727.57,
+      "x3": -1.53,
+      "x4": -0.76,
+      "x5": 726.81,
       "created_at": "2026-12-31T12:00:26.553831+00:00",
-      "updated_at": "2026-12-31T12:00:26.117807+00:00"
+      "updated_at": "2026-12-31T14:34:26.299762+00:00"
     },
     "IWM": {
       "id": 411,
@@ -973,16 +973,16 @@
       "pivot": 263.6,
       "support": 260.35,
       "resistance": 265.69,
-      "a1": null,
-      "b1": null,
-      "gap_direction": null,
-      "x1": null,
-      "x2": null,
-      "x3": null,
-      "x4": null,
-      "x5": null,
+      "a1": 262.43,
+      "b1": 261.69,
+      "gap_direction": "down",
+      "x1": 262.26,
+      "x2": 261.37,
+      "x3": -0.89,
+      "x4": -0.44,
+      "x5": 260.93,
       "created_at": "2026-12-31T12:00:26.553831+00:00",
-      "updated_at": "2026-12-31T12:00:26.117807+00:00"
+      "updated_at": "2026-12-31T14:34:26.299762+00:00"
     },
     "TSLA": {
       "id": 412,
@@ -996,16 +996,16 @@
       "pivot": 386.79,
       "support": 383.08,
       "resistance": 391.25,
-      "a1": null,
-      "b1": null,
-      "gap_direction": null,
-      "x1": null,
-      "x2": null,
-      "x3": null,
-      "x4": null,
-      "x5": null,
+      "a1": 387.41,
+      "b1": 387.36,
+      "gap_direction": "down",
+      "x1": 386.85,
+      "x2": 386.67,
+      "x3": -0.18,
+      "x4": -0.09,
+      "x5": 386.58,
       "created_at": "2026-12-31T12:00:26.553831+00:00",
-      "updated_at": "2026-12-31T12:00:26.117807+00:00"
+      "updated_at": "2026-12-31T14:34:26.299762+00:00"
     },
     "AMZN": {
       "id": 413,
@@ -1019,16 +1019,16 @@
       "pivot": 272.4,
       "support": 269.38,
       "resistance": 274.87,
-      "a1": null,
-      "b1": null,
-      "gap_direction": null,
-      "x1": null,
-      "x2": null,
-      "x3": null,
-      "x4": null,
-      "x5": null,
+      "a1": 271.7,
+      "b1": 271.65,
+      "gap_direction": "down",
+      "x1": 271.57,
+      "x2": 270.48,
+      "x3": -1.09,
+      "x4": -0.54,
+      "x5": 269.94,
       "created_at": "2026-12-31T12:00:26.553831+00:00",
-      "updated_at": "2026-12-31T12:00:26.117807+00:00"
+      "updated_at": "2026-12-31T14:34:26.299762+00:00"
     },
     "META": {
       "id": 414,
@@ -1042,16 +1042,16 @@
       "pivot": 708.6,
       "support": 695.79,
       "resistance": 717.99,
-      "a1": null,
-      "b1": null,
-      "gap_direction": null,
-      "x1": null,
-      "x2": null,
-      "x3": null,
-      "x4": null,
-      "x5": null,
+      "a1": 704.82,
+      "b1": 704.09,
+      "gap_direction": "down",
+      "x1": 704.37,
+      "x2": 701.61,
+      "x3": -2.76,
+      "x4": -1.38,
+      "x5": 700.23,
       "created_at": "2026-12-31T12:00:26.553831+00:00",
-      "updated_at": "2026-12-31T12:00:26.117807+00:00"
+      "updated_at": "2026-12-31T14:34:26.299762+00:00"
     }
   }
 }
